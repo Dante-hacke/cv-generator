@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Créateur de CV</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Créateur de CV</h1>
+
+<div class="form">
+
+<input type="text" id="nom" placeholder="Nom">
+
+<input type="text" id="email" placeholder="Email">
+
+<input type="text" id="tel" placeholder="Téléphone">
+
+<textarea id="etudes" placeholder="Tes études"></textarea>
+
+<textarea id="competences" placeholder="Tes compétences"></textarea>
+
+<button onclick="genererCV()">Générer mon CV</button>
+
+<button onclick="telechargerPDF()">Télécharger CV</button>
+
+</div>
+
+<div id="cv"></div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
